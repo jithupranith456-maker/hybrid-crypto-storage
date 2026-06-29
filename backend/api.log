@@ -1,0 +1,490 @@
+2026-03-23 11:46:15,049 - src.metadata.metadata_store - INFO - Initialized metadata file: C:\Users\pdead\OneDrive\Desktop\project\backend\data\metadata\file_metadata.json
+2026-03-23 11:46:15,068 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-23 11:46:15,075 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-23 11:46:15,316 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://10.48.32.174:5002
+2026-03-23 11:46:15,318 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-23 11:46:15,334 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 11:46:16,658 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-23 11:46:16,666 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-23 11:46:16,679 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 11:46:16,683 - werkzeug - INFO -  * Debugger PIN: 898-146-772
+2026-03-23 12:12:38,417 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-23 12:12:38,426 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-23 12:12:38,462 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://10.173.43.174:5002
+2026-03-23 12:12:38,462 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-23 12:12:38,466 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 12:12:39,739 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-23 12:12:39,747 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-23 12:12:39,758 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 12:12:39,765 - werkzeug - INFO -  * Debugger PIN: 898-146-772
+2026-03-23 12:16:53,299 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 12:16:53] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-23 12:19:09,062 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 12:19:09] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-24 09:09:16,630 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-24 09:09:16,646 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-24 09:09:16,831 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://10.48.32.174:5002
+2026-03-24 09:09:16,831 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-24 09:09:16,835 - werkzeug - INFO -  * Restarting with stat
+2026-03-24 09:09:17,688 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-24 09:09:17,696 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-24 09:09:17,725 - werkzeug - WARNING -  * Debugger is active!
+2026-03-24 09:09:17,733 - werkzeug - INFO -  * Debugger PIN: 842-111-219
+2026-03-24 09:11:13,500 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:11:13] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-24 09:18:30,226 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:18:30] "OPTIONS /api/auth/register HTTP/1.1" 200 -
+2026-03-24 09:18:31,075 - src.auth.auth_db - INFO - New user registered: jithupranith (id=1)
+2026-03-24 09:18:31,077 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:18:31] "POST /api/auth/register HTTP/1.1" 200 -
+2026-03-24 09:18:43,308 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:18:43] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-24 09:18:44,708 - src.backend.coordinator - INFO - Auto-selected sensitivity level: low (Blowfish)
+2026-03-24 09:18:44,772 - src.crypto.key_manager - INFO - Set Windows file attributes for private key
+2026-03-24 09:18:44,775 - src.backend.coordinator - INFO - RSA keys initialized
+2026-03-24 09:18:44,776 - src.storage.storage_interface - INFO - Connecting to AWS S3 at s3.amazonaws.com
+2026-03-24 09:18:46,786 - src.storage.storage_interface - WARNING - AWS S3 connection test failed: S3 operation failed; code: SignatureDoesNotMatch, message: The request signature we calculated does not match the signature you provided. Check your key and signing method., resource: None, request_id: WZ5V1WYCRKGZ461B, host_id: xt0lDjp2+SL/EHD6t3Y2NGxernaHJpp9uE5yqIZ9koowXyG3wL449efHzgivgfgQMV3kUcPC6no=
+2026-03-24 09:18:47,105 - src.backend.coordinator - ERROR - Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: SignatureDoesNotMatch, message: The request signature we calculated does not match the signature you provided. Check your key and signing method., resource: None, request_id: WZ5VD3WHTEV1QRZT, host_id: CjgwlyC2ASY0/PylatDY9bYhxNIo+Ai/fU+56liR5axN+hH8bFxG7G42fqW0Fi8Va2Kp1RfXfo8=
+2026-03-24 09:18:47,123 - __main__ - ERROR - Upload failed: Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: SignatureDoesNotMatch, message: The request signature we calculated does not match the signature you provided. Check your key and signing method., resource: None, request_id: WZ5VD3WHTEV1QRZT, host_id: CjgwlyC2ASY0/PylatDY9bYhxNIo+Ai/fU+56liR5axN+hH8bFxG7G42fqW0Fi8Va2Kp1RfXfo8=
+2026-03-24 09:18:47,137 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:18:47] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-24 09:19:10,420 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:10] "OPTIONS /api/health HTTP/1.1" 200 -
+2026-03-24 09:19:10,745 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:10] "OPTIONS /api/health HTTP/1.1" 200 -
+2026-03-24 09:19:10,763 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:10] "GET /api/health HTTP/1.1" 200 -
+2026-03-24 09:19:11,084 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:11] "GET /api/health HTTP/1.1" 200 -
+2026-03-24 09:19:23,045 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:23] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-24 09:19:23,785 - src.backend.coordinator - INFO - Auto-selected sensitivity level: medium (ChaCha20)
+2026-03-24 09:19:25,661 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: SignatureDoesNotMatch, message: The request signature we calculated does not match the signature you provided. Check your key and signing method., resource: None, request_id: YCXP9AXMFCFMNDJ3, host_id: H9+/2bzueHFbtbc5pDPT3878NdHF+SbWlQVLdCeWkxqQ2sI9prJ2u6alvgJNjcO4v6w/tbLXZWw=
+2026-03-24 09:19:25,679 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: SignatureDoesNotMatch, message: The request signature we calculated does not match the signature you provided. Check your key and signing method., resource: None, request_id: YCXP9AXMFCFMNDJ3, host_id: H9+/2bzueHFbtbc5pDPT3878NdHF+SbWlQVLdCeWkxqQ2sI9prJ2u6alvgJNjcO4v6w/tbLXZWw=
+2026-03-24 09:19:25,686 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:25] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-24 09:19:46,187 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:46] "OPTIONS /api/files HTTP/1.1" 200 -
+2026-03-24 09:19:46,505 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:46] "OPTIONS /api/files HTTP/1.1" 200 -
+2026-03-24 09:19:46,508 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:46] "GET /api/files HTTP/1.1" 200 -
+2026-03-24 09:19:46,824 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:46] "GET /api/files HTTP/1.1" 200 -
+2026-03-24 09:19:48,730 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:48] "GET /api/files HTTP/1.1" 200 -
+2026-03-24 09:19:49,012 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:49] "GET /api/files HTTP/1.1" 200 -
+2026-03-24 09:19:49,943 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:49] "OPTIONS /api/health HTTP/1.1" 200 -
+2026-03-24 09:19:50,249 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:50] "OPTIONS /api/health HTTP/1.1" 200 -
+2026-03-24 09:19:50,311 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:50] "GET /api/health HTTP/1.1" 200 -
+2026-03-24 09:19:50,706 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:50] "GET /api/health HTTP/1.1" 200 -
+2026-03-24 09:19:57,277 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:57] "OPTIONS /api/health HTTP/1.1" 200 -
+2026-03-24 09:19:57,511 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:19:57] "GET /api/health HTTP/1.1" 200 -
+2026-03-24 09:21:34,009 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:21:34] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-24 09:21:34,286 - src.backend.coordinator - INFO - Auto-selected sensitivity level: high (AES-GCM)
+2026-03-24 09:21:36,292 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: SignatureDoesNotMatch, message: The request signature we calculated does not match the signature you provided. Check your key and signing method., resource: None, request_id: 28FJZNY956XCC8E8, host_id: D/rYWFi9VGrn7WGqayWzI0r/FSaQdXdqDhpjROxviuZUKRpdpTCvg0dPZumOGpT+ehkq5cU9CU8=
+2026-03-24 09:21:36,293 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: SignatureDoesNotMatch, message: The request signature we calculated does not match the signature you provided. Check your key and signing method., resource: None, request_id: 28FJZNY956XCC8E8, host_id: D/rYWFi9VGrn7WGqayWzI0r/FSaQdXdqDhpjROxviuZUKRpdpTCvg0dPZumOGpT+ehkq5cU9CU8=
+2026-03-24 09:21:36,294 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:21:36] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-24 09:22:36,997 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:22:36] "OPTIONS /api/files HTTP/1.1" 200 -
+2026-03-24 09:22:37,001 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:22:37] "OPTIONS /api/files HTTP/1.1" 200 -
+2026-03-24 09:22:37,264 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:22:37] "GET /api/files HTTP/1.1" 200 -
+2026-03-24 09:22:37,323 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:22:37] "GET /api/files HTTP/1.1" 200 -
+2026-03-24 09:23:00,410 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:23:00] "OPTIONS /api/files HTTP/1.1" 200 -
+2026-03-24 09:23:00,719 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:23:00] "OPTIONS /api/files HTTP/1.1" 200 -
+2026-03-24 09:23:00,727 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:23:00] "GET /api/files HTTP/1.1" 200 -
+2026-03-24 09:23:01,048 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:23:01] "GET /api/files HTTP/1.1" 200 -
+2026-03-24 09:23:08,773 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:23:08] "OPTIONS /api/auth/logout HTTP/1.1" 200 -
+2026-03-24 09:23:09,041 - werkzeug - INFO - 127.0.0.1 - - [24/Mar/2026 09:23:09] "POST /api/auth/logout HTTP/1.1" 200 -
+2026-03-26 09:36:47,890 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-26 09:36:47,898 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-26 09:36:47,961 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.26.21.174:5002
+2026-03-26 09:36:47,961 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-26 09:36:47,965 - werkzeug - INFO -  * Restarting with stat
+2026-03-26 09:36:49,119 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-26 09:36:49,129 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-26 09:36:49,145 - werkzeug - WARNING -  * Debugger is active!
+2026-03-26 09:36:49,157 - werkzeug - INFO -  * Debugger PIN: 130-481-401
+2026-03-26 09:37:26,657 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:37:26] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-26 09:37:36,040 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:37:36] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-03-26 09:37:37,270 - src.auth.auth_db - INFO - User logged in: jithupranith
+2026-03-26 09:37:37,271 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:37:37] "POST /api/auth/login HTTP/1.1" 200 -
+2026-03-26 09:37:48,828 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:37:48] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-26 09:37:49,202 - src.backend.coordinator - INFO - Auto-selected sensitivity level: low (Blowfish)
+2026-03-26 09:37:49,348 - src.backend.coordinator - INFO - RSA keys initialized
+2026-03-26 09:37:49,350 - src.storage.storage_interface - INFO - Connecting to AWS S3 at s3.amazonaws.com
+2026-03-26 09:37:51,074 - src.storage.storage_interface - WARNING - AWS S3 connection test failed: S3 operation failed; code: SignatureDoesNotMatch, message: The request signature we calculated does not match the signature you provided. Check your key and signing method., resource: None, request_id: F6BTM38K1WW432DJ, host_id: Xd8Xtlii9EQ1rpqb4srcjCAaAxeB+y7gjm4lh44nGg+dUfKHL0/+/7Tdg1hLMgqT+ToG14ELVjQ=
+2026-03-26 09:37:51,413 - src.backend.coordinator - ERROR - Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: SignatureDoesNotMatch, message: The request signature we calculated does not match the signature you provided. Check your key and signing method., resource: None, request_id: F6BJM0DKW9Z07CR6, host_id: bA8cOcy0yG7LZc4ilpvHkja9Xwt8R7SUPltswtkx5jPVMRHCfJvXZbGoT+YJEszJ2Y5nJ0YB8d0=
+2026-03-26 09:37:51,416 - __main__ - ERROR - Upload failed: Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: SignatureDoesNotMatch, message: The request signature we calculated does not match the signature you provided. Check your key and signing method., resource: None, request_id: F6BJM0DKW9Z07CR6, host_id: bA8cOcy0yG7LZc4ilpvHkja9Xwt8R7SUPltswtkx5jPVMRHCfJvXZbGoT+YJEszJ2Y5nJ0YB8d0=
+2026-03-26 09:37:51,417 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:37:51] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-26 09:38:02,715 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:38:02] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-26 09:38:03,047 - src.backend.coordinator - INFO - Auto-selected sensitivity level: medium (ChaCha20)
+2026-03-26 09:38:04,954 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: SignatureDoesNotMatch, message: The request signature we calculated does not match the signature you provided. Check your key and signing method., resource: None, request_id: C6TDJZ18CMDHQ3EN, host_id: Y+vaRxx1Jaf70UKlPosP5+3r/GjXOn3GcWv0QSXNFKXu3UVsOr8AT8FM9TCebu2uqqjqki2kOjnt3BuQAcWrC7qJbvpAOCNq
+2026-03-26 09:38:04,955 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: SignatureDoesNotMatch, message: The request signature we calculated does not match the signature you provided. Check your key and signing method., resource: None, request_id: C6TDJZ18CMDHQ3EN, host_id: Y+vaRxx1Jaf70UKlPosP5+3r/GjXOn3GcWv0QSXNFKXu3UVsOr8AT8FM9TCebu2uqqjqki2kOjnt3BuQAcWrC7qJbvpAOCNq
+2026-03-26 09:38:04,957 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:38:04] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-26 09:38:26,764 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:38:26] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-26 09:38:27,163 - src.backend.coordinator - INFO - Auto-selected sensitivity level: high (AES-GCM)
+2026-03-26 09:38:29,048 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: SignatureDoesNotMatch, message: The request signature we calculated does not match the signature you provided. Check your key and signing method., resource: None, request_id: PMZXK8B9BHWMZSB1, host_id: FxwzIr4GSapWHu3ob2MTmbwLUWopHvshfNVNOcFMmOZc9yMPHzVLd2bw+rEFVXBQmanWdGAWZDu6RFbSAc7d5dqJUxg0MS+3
+2026-03-26 09:38:29,048 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: SignatureDoesNotMatch, message: The request signature we calculated does not match the signature you provided. Check your key and signing method., resource: None, request_id: PMZXK8B9BHWMZSB1, host_id: FxwzIr4GSapWHu3ob2MTmbwLUWopHvshfNVNOcFMmOZc9yMPHzVLd2bw+rEFVXBQmanWdGAWZDu6RFbSAc7d5dqJUxg0MS+3
+2026-03-26 09:38:29,050 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:38:29] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-26 09:43:37,827 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-26 09:43:37,836 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-26 09:43:37,908 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.26.21.174:5002
+2026-03-26 09:43:37,911 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-26 09:43:37,913 - werkzeug - INFO -  * Restarting with stat
+2026-03-26 09:43:39,145 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-26 09:43:39,152 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-26 09:43:39,170 - werkzeug - WARNING -  * Debugger is active!
+2026-03-26 09:43:39,176 - werkzeug - INFO -  * Debugger PIN: 130-481-401
+2026-03-26 09:44:27,441 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:44:27] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-26 09:44:27,708 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:44:27] "[31m[1mPOST /api/upload HTTP/1.1[0m" 401 -
+2026-03-26 09:44:38,026 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:44:38] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-26 09:44:38,337 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:44:38] "[31m[1mPOST /api/upload HTTP/1.1[0m" 401 -
+2026-03-26 09:44:40,601 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:44:40] "OPTIONS /api/health HTTP/1.1" 200 -
+2026-03-26 09:44:40,907 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:44:40] "OPTIONS /api/health HTTP/1.1" 200 -
+2026-03-26 09:44:40,967 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:44:40] "GET /api/health HTTP/1.1" 200 -
+2026-03-26 09:44:41,287 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:44:41] "GET /api/health HTTP/1.1" 200 -
+2026-03-26 09:45:22,334 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:45:22] "OPTIONS /api/auth/logout HTTP/1.1" 200 -
+2026-03-26 09:45:22,609 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:45:22] "POST /api/auth/logout HTTP/1.1" 200 -
+2026-03-26 09:45:37,301 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:45:37] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-03-26 09:45:38,892 - src.auth.auth_db - INFO - User logged in: jithupranith
+2026-03-26 09:45:38,893 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:45:38] "POST /api/auth/login HTTP/1.1" 200 -
+2026-03-26 09:45:38,955 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:45:38] "OPTIONS /api/health HTTP/1.1" 200 -
+2026-03-26 09:45:39,279 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:45:39] "OPTIONS /api/health HTTP/1.1" 200 -
+2026-03-26 09:45:39,283 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:45:39] "GET /api/health HTTP/1.1" 200 -
+2026-03-26 09:45:39,636 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:45:39] "GET /api/health HTTP/1.1" 200 -
+2026-03-26 09:45:48,872 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:45:48] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-26 09:45:49,148 - src.backend.coordinator - INFO - Auto-selected sensitivity level: low (Blowfish)
+2026-03-26 09:45:49,337 - src.backend.coordinator - INFO - RSA keys initialized
+2026-03-26 09:45:49,338 - src.storage.storage_interface - INFO - Connecting to AWS S3 at s3.amazonaws.com
+2026-03-26 09:45:50,977 - src.storage.storage_interface - WARNING - AWS S3 connection test failed: S3 operation failed; code: SignatureDoesNotMatch, message: The request signature we calculated does not match the signature you provided. Check your key and signing method., resource: None, request_id: S0J2XFV37EKH2F6R, host_id: sAW3XZMZWkcUyszZMGaozXODzz8jMeXFBfjSK9D11CZwYHVp6HUDxPNHCkD02wxBP7hUZT9hipg=
+2026-03-26 09:45:51,241 - src.backend.coordinator - ERROR - Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: SignatureDoesNotMatch, message: The request signature we calculated does not match the signature you provided. Check your key and signing method., resource: None, request_id: 8DVYFGRVTK916TZV, host_id: L0QQF4CEI31pWqX344Z3ghKEJIdzvroJrsYc8lrdR5ZpKAQ/zW5WDHngEOY1TohhUMGAci6QkZs=
+2026-03-26 09:45:51,242 - __main__ - ERROR - Upload failed: Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: SignatureDoesNotMatch, message: The request signature we calculated does not match the signature you provided. Check your key and signing method., resource: None, request_id: 8DVYFGRVTK916TZV, host_id: L0QQF4CEI31pWqX344Z3ghKEJIdzvroJrsYc8lrdR5ZpKAQ/zW5WDHngEOY1TohhUMGAci6QkZs=
+2026-03-26 09:45:51,243 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2026 09:45:51] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 10:00:38,602 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-28 10:00:38,609 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-28 10:00:38,667 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.26.21.174:5002
+2026-03-28 10:00:38,668 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-28 10:00:38,671 - werkzeug - INFO -  * Restarting with stat
+2026-03-28 10:00:39,543 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-28 10:00:39,549 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-28 10:00:39,560 - werkzeug - WARNING -  * Debugger is active!
+2026-03-28 10:00:39,568 - werkzeug - INFO -  * Debugger PIN: 825-765-707
+2026-03-28 10:01:09,015 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:01:09] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-28 10:01:23,005 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:01:23] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 10:01:23,259 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:01:23] "[31m[1mPOST /api/upload HTTP/1.1[0m" 401 -
+2026-03-28 10:06:30,915 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-28 10:06:30,923 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-28 10:06:30,966 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.26.21.174:5002
+2026-03-28 10:06:30,967 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-28 10:06:30,970 - werkzeug - INFO -  * Restarting with stat
+2026-03-28 10:06:31,783 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-28 10:06:31,790 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-28 10:06:31,802 - werkzeug - WARNING -  * Debugger is active!
+2026-03-28 10:06:31,807 - werkzeug - INFO -  * Debugger PIN: 825-765-707
+2026-03-28 10:07:03,466 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:07:03] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 10:07:03,733 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:07:03] "[31m[1mPOST /api/upload HTTP/1.1[0m" 401 -
+2026-03-28 10:07:15,526 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:07:15] "OPTIONS /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 10:07:15,847 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:07:15] "POST /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 10:07:22,459 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:07:22] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-03-28 10:07:23,284 - src.auth.auth_db - INFO - User logged in: jithupranith
+2026-03-28 10:07:23,285 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:07:23] "POST /api/auth/login HTTP/1.1" 200 -
+2026-03-28 10:07:30,006 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:07:30] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 10:07:30,331 - src.backend.coordinator - INFO - Auto-selected sensitivity level: low (Blowfish)
+2026-03-28 10:07:30,453 - src.backend.coordinator - INFO - RSA keys initialized
+2026-03-28 10:07:30,453 - src.storage.storage_interface - INFO - Connecting to AWS S3 at s3.amazonaws.com
+2026-03-28 10:07:33,645 - src.storage.storage_interface - WARNING - AWS S3 connection test failed: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: QJEM07PCRBQKNJY8, host_id: tlYQbR8qZxhvf6nvXcRxyLpfAFVBqwdQ6Ps1MYd8rMbAkSzqEfsslhZ8hQwXsloIrV77hIb1Z5JbzetcCtos7gg2pN4YtEwZ
+2026-03-28 10:07:33,911 - src.backend.coordinator - ERROR - Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: QJEYK8YJ7MPWF05G, host_id: wcgLOiXXRKL5psHWtt4dukX1bhkzdf0sWqa3pI49iHGF9Vu8NBZcUJIXTAjSTFAC2pAk8avb8G9/WgYXluf0HGTnNPLFj54k
+2026-03-28 10:07:33,912 - __main__ - ERROR - Upload failed: Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: QJEYK8YJ7MPWF05G, host_id: wcgLOiXXRKL5psHWtt4dukX1bhkzdf0sWqa3pI49iHGF9Vu8NBZcUJIXTAjSTFAC2pAk8avb8G9/WgYXluf0HGTnNPLFj54k
+2026-03-28 10:07:33,913 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:07:33] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 10:08:40,982 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:08:40] "OPTIONS /api/health HTTP/1.1" 200 -
+2026-03-28 10:08:40,983 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:08:40] "OPTIONS /api/health HTTP/1.1" 200 -
+2026-03-28 10:08:41,241 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:08:41] "GET /api/health HTTP/1.1" 200 -
+2026-03-28 10:08:41,310 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:08:41] "GET /api/health HTTP/1.1" 200 -
+2026-03-28 10:08:47,584 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:08:47] "OPTIONS /api/files HTTP/1.1" 200 -
+2026-03-28 10:08:47,897 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:08:47] "OPTIONS /api/files HTTP/1.1" 200 -
+2026-03-28 10:08:47,903 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:08:47] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 10:08:48,241 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:08:48] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 10:08:49,622 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:08:49] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 10:08:49,944 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:08:49] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 10:08:57,744 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:08:57] "OPTIONS /api/health HTTP/1.1" 200 -
+2026-03-28 10:08:57,747 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:08:57] "OPTIONS /api/health HTTP/1.1" 200 -
+2026-03-28 10:08:58,017 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:08:58] "GET /api/health HTTP/1.1" 200 -
+2026-03-28 10:08:58,076 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:08:58] "GET /api/health HTTP/1.1" 200 -
+2026-03-28 10:09:44,845 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:09:44] "OPTIONS /api/files HTTP/1.1" 200 -
+2026-03-28 10:09:45,157 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:09:45] "OPTIONS /api/files HTTP/1.1" 200 -
+2026-03-28 10:09:45,177 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:09:45] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 10:09:45,491 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:09:45] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 10:09:46,880 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:09:46] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 10:09:47,153 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:09:47] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 10:09:47,420 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:09:47] "OPTIONS /api/health HTTP/1.1" 200 -
+2026-03-28 10:09:47,730 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:09:47] "OPTIONS /api/health HTTP/1.1" 200 -
+2026-03-28 10:09:47,738 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:09:47] "GET /api/health HTTP/1.1" 200 -
+2026-03-28 10:09:48,065 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:09:48] "GET /api/health HTTP/1.1" 200 -
+2026-03-28 10:17:30,153 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-28 10:17:30,161 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-28 10:17:30,212 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.26.21.174:5002
+2026-03-28 10:17:30,213 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-28 10:17:30,216 - werkzeug - INFO -  * Restarting with stat
+2026-03-28 10:17:31,527 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-28 10:17:31,534 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-28 10:17:31,547 - werkzeug - WARNING -  * Debugger is active!
+2026-03-28 10:17:31,551 - werkzeug - INFO -  * Debugger PIN: 825-765-707
+2026-03-28 10:18:55,778 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:18:55] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 10:18:56,042 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:18:56] "[31m[1mPOST /api/upload HTTP/1.1[0m" 401 -
+2026-03-28 10:19:03,924 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:19:03] "OPTIONS /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 10:19:04,237 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:19:04] "POST /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 10:19:11,712 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:19:11] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-03-28 10:19:12,970 - src.auth.auth_db - INFO - User logged in: jithupranith
+2026-03-28 10:19:12,972 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:19:12] "POST /api/auth/login HTTP/1.1" 200 -
+2026-03-28 10:19:24,461 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:19:24] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 10:19:24,786 - src.backend.coordinator - INFO - Auto-selected sensitivity level: low (Blowfish)
+2026-03-28 10:19:24,880 - src.backend.coordinator - INFO - RSA keys initialized
+2026-03-28 10:19:24,880 - src.storage.storage_interface - INFO - Connecting to AWS S3 at s3.amazonaws.com
+2026-03-28 10:19:26,569 - src.storage.storage_interface - WARNING - AWS S3 connection test failed: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: Y3T4C8WJTW6SXWJJ, host_id: 4haFjeNaPoa8kj044N94YI8GnKxUz/iJgwMAxs2SdepFz3R3hNs8GczaJ/a9tTiqkhlYMXlp1xgtuuN28wKH5w3f9Lnbv4Pz
+2026-03-28 10:19:26,832 - src.backend.coordinator - ERROR - Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: Y3TA3HDM6RPR7YS1, host_id: REShX0hXhurx2cNCTpr7vw2S4ZdgbU0GZp9hS/Ay3McXvogKltFDsHtOMJp6rBCfzVAvvViywO/l/X0WdgnSpYdXgJHueXSD
+2026-03-28 10:19:26,833 - __main__ - ERROR - Upload failed: Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: Y3TA3HDM6RPR7YS1, host_id: REShX0hXhurx2cNCTpr7vw2S4ZdgbU0GZp9hS/Ay3McXvogKltFDsHtOMJp6rBCfzVAvvViywO/l/X0WdgnSpYdXgJHueXSD
+2026-03-28 10:19:26,834 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:19:26] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 10:22:35,747 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-28 10:22:35,754 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-28 10:22:35,814 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.26.21.174:5002
+2026-03-28 10:22:35,822 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-28 10:22:35,825 - werkzeug - INFO -  * Restarting with stat
+2026-03-28 10:22:36,913 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-28 10:22:36,919 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-28 10:22:36,933 - werkzeug - WARNING -  * Debugger is active!
+2026-03-28 10:22:36,938 - werkzeug - INFO -  * Debugger PIN: 825-765-707
+2026-03-28 10:23:18,895 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:23:18] "OPTIONS /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 10:23:19,164 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:23:19] "POST /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 10:23:32,782 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:23:32] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-03-28 10:23:33,775 - src.auth.auth_db - INFO - User logged in: jithupranith
+2026-03-28 10:23:33,778 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:23:33] "POST /api/auth/login HTTP/1.1" 200 -
+2026-03-28 10:23:44,629 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:23:44] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 10:23:44,988 - src.backend.coordinator - INFO - Auto-selected sensitivity level: low (Blowfish)
+2026-03-28 10:23:45,102 - src.backend.coordinator - INFO - RSA keys initialized
+2026-03-28 10:23:45,103 - src.storage.storage_interface - INFO - Connecting to AWS S3 at s3.amazonaws.com
+2026-03-28 10:23:46,852 - src.storage.storage_interface - WARNING - AWS S3 connection test failed: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: 6VA9ZAKMMYKVKEC6, host_id: +P1qYHrcmSKfqo7CQWniSI7wfqH+i0YLiBpNBZ1VxaB/f0u/IurspvjMYLDj8V+5+gdhFHHzeco=
+2026-03-28 10:23:47,116 - src.backend.coordinator - ERROR - Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: 6VAD34M146C7Z7P2, host_id: TQA+fGlxyEcLwx3acnXWPcHYQlXGQttXRX0NcR0QAZi4wp104O5m4dBHLqP1nMNRz26LwYcjpSQ=
+2026-03-28 10:23:47,117 - __main__ - ERROR - Upload failed: Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: 6VAD34M146C7Z7P2, host_id: TQA+fGlxyEcLwx3acnXWPcHYQlXGQttXRX0NcR0QAZi4wp104O5m4dBHLqP1nMNRz26LwYcjpSQ=
+2026-03-28 10:23:47,118 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:23:47] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 10:30:43,888 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-28 10:30:43,894 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-28 10:30:43,941 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.26.21.174:5002
+2026-03-28 10:30:43,942 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-28 10:30:43,945 - werkzeug - INFO -  * Restarting with stat
+2026-03-28 10:30:44,721 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-28 10:30:44,726 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-28 10:30:44,738 - werkzeug - WARNING -  * Debugger is active!
+2026-03-28 10:30:44,743 - werkzeug - INFO -  * Debugger PIN: 825-765-707
+2026-03-28 10:31:13,934 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:31:13] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 10:31:14,201 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:31:14] "[31m[1mPOST /api/upload HTTP/1.1[0m" 401 -
+2026-03-28 10:31:26,376 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:31:26] "OPTIONS /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 10:31:26,691 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:31:26] "POST /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 10:31:32,339 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:31:32] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-03-28 10:31:33,166 - src.auth.auth_db - INFO - User logged in: jithupranith
+2026-03-28 10:31:33,168 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:31:33] "POST /api/auth/login HTTP/1.1" 200 -
+2026-03-28 10:31:39,415 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:31:39] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 10:31:39,759 - src.backend.coordinator - INFO - Auto-selected sensitivity level: low (Blowfish)
+2026-03-28 10:31:39,859 - src.backend.coordinator - INFO - RSA keys initialized
+2026-03-28 10:31:39,860 - src.storage.storage_interface - INFO - Connecting to AWS S3 at s3.amazonaws.com
+2026-03-28 10:31:41,379 - src.storage.storage_interface - WARNING - AWS S3 connection test failed: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: RYQGEH55K4AJ3SNX, host_id: s8vjUN/qkkRI/TrVw/WR7f2f2zpsgsGNA9YRdfw4ac2sq26S/lYzW5nqgAekjxDTyqB3iiR108EoH0S5bjdX1PaALfNZnpzf
+2026-03-28 10:31:41,652 - src.backend.coordinator - ERROR - Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: RYQRGHJM257X0KWJ, host_id: GrGJ1uvkXTNIlyAUgPesxvkXhUVwPYzaKEbtd+va6PVl527973y8TS0k06DFuxN1A7ZMa2bFuJBtHHQcOnrlpdTP4On5Iu5b
+2026-03-28 10:31:41,654 - __main__ - ERROR - Upload failed: Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: RYQRGHJM257X0KWJ, host_id: GrGJ1uvkXTNIlyAUgPesxvkXhUVwPYzaKEbtd+va6PVl527973y8TS0k06DFuxN1A7ZMa2bFuJBtHHQcOnrlpdTP4On5Iu5b
+2026-03-28 10:31:41,655 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:31:41] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 10:41:49,004 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-28 10:41:49,010 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-28 10:41:49,054 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.26.21.174:5002
+2026-03-28 10:41:49,055 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-28 10:41:49,059 - werkzeug - INFO -  * Restarting with stat
+2026-03-28 10:41:49,812 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-28 10:41:49,818 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-28 10:41:49,833 - werkzeug - WARNING -  * Debugger is active!
+2026-03-28 10:41:49,842 - werkzeug - INFO -  * Debugger PIN: 825-765-707
+2026-03-28 10:42:13,969 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:42:13] "OPTIONS /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 10:42:14,237 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:42:14] "POST /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 10:42:19,800 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:42:19] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-03-28 10:42:20,640 - src.auth.auth_db - INFO - User logged in: jithupranith
+2026-03-28 10:42:20,641 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:42:20] "POST /api/auth/login HTTP/1.1" 200 -
+2026-03-28 10:42:26,254 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:42:26] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 10:42:26,589 - src.backend.coordinator - INFO - Auto-selected sensitivity level: low (Blowfish)
+2026-03-28 10:42:26,677 - src.backend.coordinator - INFO - RSA keys initialized
+2026-03-28 10:42:26,678 - src.storage.storage_interface - INFO - Connecting to AWS S3 at s3.amazonaws.com
+2026-03-28 10:42:28,157 - src.storage.storage_interface - WARNING - AWS S3 connection test failed: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: TBD8KFHCW044BQS7, host_id: RWCyR1I0G4zO9DEyVCxsCdlPXM0KlHYAkypampD9sXz6UmetCDLKRkAG6w+Qbe9gnJabJbHTijI=
+2026-03-28 10:42:28,481 - src.backend.coordinator - ERROR - Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: H5K2BVWF2CXBG0E4, host_id: BSLDTitWt+tUNNoTrgHjZnPa0QZlb5X+/QIsCpwtD4w6nJK9W7AAei/lxkD3ShwMDclBFatHUTI=
+2026-03-28 10:42:28,482 - __main__ - ERROR - Upload failed: Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: H5K2BVWF2CXBG0E4, host_id: BSLDTitWt+tUNNoTrgHjZnPa0QZlb5X+/QIsCpwtD4w6nJK9W7AAei/lxkD3ShwMDclBFatHUTI=
+2026-03-28 10:42:28,484 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:42:28] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 10:42:37,696 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:42:37] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 10:42:38,044 - src.backend.coordinator - INFO - Auto-selected sensitivity level: medium (ChaCha20)
+2026-03-28 10:42:39,571 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: 3VQCV7XKMN73QTF1, host_id: ofSUbABeeGNfSRJ54oan2+Fzz8TF1s+mt9tGmUwd25tGPB447o3DSBSGgpiqqlBZS+EysXXmljPuD0ANM4gniRdurnTgK/Fp
+2026-03-28 10:42:39,572 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: 3VQCV7XKMN73QTF1, host_id: ofSUbABeeGNfSRJ54oan2+Fzz8TF1s+mt9tGmUwd25tGPB447o3DSBSGgpiqqlBZS+EysXXmljPuD0ANM4gniRdurnTgK/Fp
+2026-03-28 10:42:39,573 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 10:42:39] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 17:25:27,198 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-28 17:25:27,201 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-28 17:25:27,219 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.26.21.174:5002
+2026-03-28 17:25:27,220 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-28 17:25:27,222 - werkzeug - INFO -  * Restarting with stat
+2026-03-28 17:25:27,602 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-28 17:25:27,605 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-28 17:25:27,610 - werkzeug - WARNING -  * Debugger is active!
+2026-03-28 17:25:27,616 - werkzeug - INFO -  * Debugger PIN: 115-683-249
+2026-03-28 17:25:54,587 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:25:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-28 17:26:34,746 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:26:34] "OPTIONS /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 17:26:35,012 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:26:35] "POST /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 17:26:41,382 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:26:41] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-03-28 17:26:42,081 - src.auth.auth_db - INFO - User logged in: jithupranith
+2026-03-28 17:26:42,082 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:26:42] "POST /api/auth/login HTTP/1.1" 200 -
+2026-03-28 17:26:49,466 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:26:49] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 17:26:49,782 - src.backend.coordinator - INFO - Auto-selected sensitivity level: low (Blowfish)
+2026-03-28 17:26:49,861 - src.backend.coordinator - INFO - RSA keys initialized
+2026-03-28 17:26:49,862 - src.storage.storage_interface - INFO - Connecting to AWS S3 at s3.amazonaws.com
+2026-03-28 17:26:51,154 - src.storage.storage_interface - WARNING - AWS S3 connection test failed: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: YXV9C62QP8KPE143, host_id: /0SMWzId4xI4COBX0XZmflrMLA7q0iuMZb75Uy1divY8ydicK0lPivg3RfKc3BWvgDDmwNMF0s4=
+2026-03-28 17:26:51,436 - src.backend.coordinator - ERROR - Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: YXVBTPKPZNH2WW53, host_id: 49eV6M3FAktj78eBypLdoOGNR/nCCLwHaxXT9Mao3uLqLkcet+XHD2MQW/szj8NciCKKXi59LWE=
+2026-03-28 17:26:51,436 - __main__ - ERROR - Upload failed: Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: YXVBTPKPZNH2WW53, host_id: 49eV6M3FAktj78eBypLdoOGNR/nCCLwHaxXT9Mao3uLqLkcet+XHD2MQW/szj8NciCKKXi59LWE=
+2026-03-28 17:26:51,437 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:26:51] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 17:27:02,004 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:27:02] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 17:27:02,318 - src.backend.coordinator - INFO - Auto-selected sensitivity level: medium (ChaCha20)
+2026-03-28 17:27:03,580 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: SQZQDSZ42C94TMMH, host_id: e4mpTgIOcIY02yOUJaooaBM8Qxv9701neC2Yc75YTHB+wROHyhHoTTDenf1EVPIb5wleS6+214DkS88DEBYV/dg37pot186G
+2026-03-28 17:27:03,581 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: SQZQDSZ42C94TMMH, host_id: e4mpTgIOcIY02yOUJaooaBM8Qxv9701neC2Yc75YTHB+wROHyhHoTTDenf1EVPIb5wleS6+214DkS88DEBYV/dg37pot186G
+2026-03-28 17:27:03,581 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:27:03] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 17:27:13,397 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:27:13] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 17:27:13,714 - src.backend.coordinator - INFO - Auto-selected sensitivity level: high (AES-GCM)
+2026-03-28 17:27:14,978 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: DB7W1ESKM1Q7TX0H, host_id: 40PiQV72fQUMVJrpG94VDjokpgc3Qx1ItowCm49KM1XjA7RyU47P1RFRV8xe9ft01POXb7heI9Fpah2ymkcDGL3F0gnZdXUU
+2026-03-28 17:27:14,979 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: DB7W1ESKM1Q7TX0H, host_id: 40PiQV72fQUMVJrpG94VDjokpgc3Qx1ItowCm49KM1XjA7RyU47P1RFRV8xe9ft01POXb7heI9Fpah2ymkcDGL3F0gnZdXUU
+2026-03-28 17:27:14,979 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:27:14] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 17:27:47,673 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:27:47] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 17:27:48,029 - src.backend.coordinator - INFO - Auto-selected sensitivity level: low (Blowfish)
+2026-03-28 17:27:51,906 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: SEDK6X9GPE31QY0C, host_id: EWYY1Gbr8HQvv/qA83LHOd/rdhk/4/UZ5kOzq4M5e0G33Zmk1OQjqELGO1xDSwx/d2RkwvW+mSH4PFVIoeATUeH2R3JxYGX5
+2026-03-28 17:27:51,908 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: SEDK6X9GPE31QY0C, host_id: EWYY1Gbr8HQvv/qA83LHOd/rdhk/4/UZ5kOzq4M5e0G33Zmk1OQjqELGO1xDSwx/d2RkwvW+mSH4PFVIoeATUeH2R3JxYGX5
+2026-03-28 17:27:51,909 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:27:51] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 17:31:21,044 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:21] "OPTIONS /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 17:31:21,307 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:21] "POST /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 17:31:27,909 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:27] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-03-28 17:31:28,604 - src.auth.auth_db - INFO - User logged in: jithupranith
+2026-03-28 17:31:28,604 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:28] "POST /api/auth/login HTTP/1.1" 200 -
+2026-03-28 17:31:32,512 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:32] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 17:31:32,843 - src.backend.coordinator - INFO - Auto-selected sensitivity level: medium (ChaCha20)
+2026-03-28 17:31:34,038 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: BGAP3GE8XGJRT26Q, host_id: tF4PBICBN9DGLK+WjT9HcopKEWmZibzplTyqAZoGbSCi68d+tRmsfV8YDxtYQAmutR5u9sTPzME=
+2026-03-28 17:31:34,039 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: BGAP3GE8XGJRT26Q, host_id: tF4PBICBN9DGLK+WjT9HcopKEWmZibzplTyqAZoGbSCi68d+tRmsfV8YDxtYQAmutR5u9sTPzME=
+2026-03-28 17:31:34,039 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:34] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 17:31:41,172 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:41] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 17:31:41,485 - src.backend.coordinator - INFO - Auto-selected sensitivity level: high (AES-GCM)
+2026-03-28 17:31:42,638 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: 9PGKWTZ71SEXCYZ0, host_id: oWWm5o3S2QkyI0v7RLMRFhis3yFMHOFHZwSwLxDWucEKpuX3jshFSDCA2yt7ZSi1Bgae+d+CCA8C/QMeLlRrDxD3B/DYKaX3tpv3Y222g4A=
+2026-03-28 17:31:42,639 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: 9PGKWTZ71SEXCYZ0, host_id: oWWm5o3S2QkyI0v7RLMRFhis3yFMHOFHZwSwLxDWucEKpuX3jshFSDCA2yt7ZSi1Bgae+d+CCA8C/QMeLlRrDxD3B/DYKaX3tpv3Y222g4A=
+2026-03-28 17:31:42,639 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:42] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 17:31:48,780 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:48] "OPTIONS /api/health HTTP/1.1" 200 -
+2026-03-28 17:31:49,096 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:49] "OPTIONS /api/health HTTP/1.1" 200 -
+2026-03-28 17:31:49,116 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:49] "GET /api/health HTTP/1.1" 200 -
+2026-03-28 17:31:49,424 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:49] "GET /api/health HTTP/1.1" 200 -
+2026-03-28 17:31:53,834 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:53] "OPTIONS /api/files HTTP/1.1" 200 -
+2026-03-28 17:31:53,834 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:53] "OPTIONS /api/files HTTP/1.1" 200 -
+2026-03-28 17:31:54,083 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:54] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 17:31:54,162 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:54] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 17:31:54,396 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:54] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 17:31:54,473 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:54] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 17:31:58,980 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:31:58] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 17:31:59,328 - src.backend.coordinator - INFO - Auto-selected sensitivity level: low (Blowfish)
+2026-03-28 17:32:02,551 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: TDYGHQ50ZV8G3CNR, host_id: ENQbPrFM37Y4eIBUU+Jmciq+a0Qj+uVvdje/dB0LsnI1eQDY2yuwHMAAlTWN+vH7RIR84pH2Bzo=
+2026-03-28 17:32:02,551 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: TDYGHQ50ZV8G3CNR, host_id: ENQbPrFM37Y4eIBUU+Jmciq+a0Qj+uVvdje/dB0LsnI1eQDY2yuwHMAAlTWN+vH7RIR84pH2Bzo=
+2026-03-28 17:32:02,552 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:32:02] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 17:38:57,069 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:38:57] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 17:38:57,334 - src.backend.coordinator - INFO - Auto-selected sensitivity level: medium (ChaCha20)
+2026-03-28 17:38:58,589 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: 1MQ1M0DPZC68WJ20, host_id: IGh5LwpYdnx7J84Wx2ghaVYRbDqUxNd3cp04hfARDFiWfgJuevObojYIe370hg1BFp9tCZ676Doy7mEnDbNYmyPSsFQqsllA
+2026-03-28 17:38:58,589 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: 1MQ1M0DPZC68WJ20, host_id: IGh5LwpYdnx7J84Wx2ghaVYRbDqUxNd3cp04hfARDFiWfgJuevObojYIe370hg1BFp9tCZ676Doy7mEnDbNYmyPSsFQqsllA
+2026-03-28 17:38:58,590 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:38:58] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 17:39:54,558 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:39:54] "OPTIONS /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 17:39:54,865 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:39:54] "POST /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 17:45:58,694 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:45:58] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-03-28 17:45:59,353 - src.auth.auth_db - INFO - User logged in: jithupranith
+2026-03-28 17:45:59,354 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:45:59] "POST /api/auth/login HTTP/1.1" 200 -
+2026-03-28 17:46:09,860 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:46:09] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 17:46:10,171 - src.backend.coordinator - INFO - Auto-selected sensitivity level: high (AES-GCM)
+2026-03-28 17:46:11,375 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: 07XBQ4Y2HE0EMH6C, host_id: BIvYRU4BPExh+9XfVH2t3bwKX7LGZguJkivQduBUmuajsSttn7U3SUCVXMmu0E++CuX2GW1tcTQ=
+2026-03-28 17:46:11,376 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: 07XBQ4Y2HE0EMH6C, host_id: BIvYRU4BPExh+9XfVH2t3bwKX7LGZguJkivQduBUmuajsSttn7U3SUCVXMmu0E++CuX2GW1tcTQ=
+2026-03-28 17:46:11,377 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:46:11] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 17:46:16,378 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:46:16] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 17:46:16,692 - src.backend.coordinator - INFO - Auto-selected sensitivity level: low (Blowfish)
+2026-03-28 17:46:17,368 - urllib3.connectionpool - WARNING - Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /hybrid-crypto-storage-encrypted-files?location=
+2026-03-28 17:46:18,542 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: 4M626K5HCEPP4TST, host_id: aigy0dp+M2MVseRdbQap930VnqT2ftf0nZAXC6AyYoQKN28dH5G3DJ9wMJhIbEWE2PqB/7V3Gb4=
+2026-03-28 17:46:18,542 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: 4M626K5HCEPP4TST, host_id: aigy0dp+M2MVseRdbQap930VnqT2ftf0nZAXC6AyYoQKN28dH5G3DJ9wMJhIbEWE2PqB/7V3Gb4=
+2026-03-28 17:46:18,543 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:46:18] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 17:53:43,527 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:53:43] "OPTIONS /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 17:53:43,776 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:53:43] "POST /api/auth/logout HTTP/1.1" 200 -
+2026-03-28 17:53:49,462 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:53:49] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-03-28 17:53:50,167 - src.auth.auth_db - INFO - User logged in: jithupranith
+2026-03-28 17:53:50,168 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:53:50] "POST /api/auth/login HTTP/1.1" 200 -
+2026-03-28 17:53:56,510 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:53:56] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 17:53:56,825 - src.backend.coordinator - INFO - Auto-selected sensitivity level: medium (ChaCha20)
+2026-03-28 17:53:58,080 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: HMMKR2Q7EG0694XJ, host_id: GzX8Y+GAlkES/eUdQHM3UltMdi7hax1iXXtIFGP41M86x9aAqzpABCeyG23+1MowhM6dzSUShek=
+2026-03-28 17:53:58,081 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: HMMKR2Q7EG0694XJ, host_id: GzX8Y+GAlkES/eUdQHM3UltMdi7hax1iXXtIFGP41M86x9aAqzpABCeyG23+1MowhM6dzSUShek=
+2026-03-28 17:53:58,081 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:53:58] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 17:55:23,703 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:55:23] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 17:55:23,955 - src.backend.coordinator - INFO - Auto-selected sensitivity level: high (AES-GCM)
+2026-03-28 17:55:25,179 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: EZ04W15EBMMQ4Q6Q, host_id: THRgAtT1FUxLNouDw2UApreOc1EUL0tVd7zV2QbKhHaKTUrgIW98WS3cxtTy7nCjFYPLQs/JVB3QBxq8uC+3GP8prdRWVW8+
+2026-03-28 17:55:25,180 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: EZ04W15EBMMQ4Q6Q, host_id: THRgAtT1FUxLNouDw2UApreOc1EUL0tVd7zV2QbKhHaKTUrgIW98WS3cxtTy7nCjFYPLQs/JVB3QBxq8uC+3GP8prdRWVW8+
+2026-03-28 17:55:25,180 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:55:25] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 17:55:32,820 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:55:32] "OPTIONS /api/files HTTP/1.1" 200 -
+2026-03-28 17:55:33,125 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:55:33] "OPTIONS /api/files HTTP/1.1" 200 -
+2026-03-28 17:55:33,129 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:55:33] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 17:55:33,435 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:55:33] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 17:55:34,023 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:55:34] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 17:55:34,276 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:55:34] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 17:55:35,342 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:55:35] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 17:55:35,651 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:55:35] "GET /api/files HTTP/1.1" 200 -
+2026-03-28 17:55:44,271 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:55:44] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 17:55:44,541 - src.backend.coordinator - INFO - Auto-selected sensitivity level: low (Blowfish)
+2026-03-28 17:55:45,906 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: SX8SDR8N2AD9E0D9, host_id: lfUoIG9HXToJqneDkcGnZOWd5OgdGpsMakySTC46iL0HE9/Ktbn4tsXHvHUufwHxYKiVn4GNth4=
+2026-03-28 17:55:45,906 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: SX8SDR8N2AD9E0D9, host_id: lfUoIG9HXToJqneDkcGnZOWd5OgdGpsMakySTC46iL0HE9/Ktbn4tsXHvHUufwHxYKiVn4GNth4=
+2026-03-28 17:55:45,907 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 17:55:45] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-28 18:02:58,050 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 18:02:58] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-28 18:02:58,293 - src.backend.coordinator - INFO - Auto-selected sensitivity level: medium (ChaCha20)
+2026-03-28 18:03:00,770 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: 6KWVAMP6GMV89Z2R, host_id: jQE+z9cYmGG6g8dY2Jdh4lrsZcDfIsDRZtaS9FapeeIuCIwN1dJ5+d+NY45jRRDEuBxKwINWbLA=
+2026-03-28 18:03:00,772 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: 6KWVAMP6GMV89Z2R, host_id: jQE+z9cYmGG6g8dY2Jdh4lrsZcDfIsDRZtaS9FapeeIuCIwN1dJ5+d+NY45jRRDEuBxKwINWbLA=
+2026-03-28 18:03:00,774 - werkzeug - INFO - 127.0.0.1 - - [28/Mar/2026 18:03:00] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-29 09:40:32,201 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-29 09:40:32,206 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-29 09:40:32,229 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.26.21.174:5002
+2026-03-29 09:40:32,229 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-29 09:40:32,231 - werkzeug - INFO -  * Restarting with stat
+2026-03-29 09:40:32,669 - src.auth.auth_db - INFO - Auth DB initialised at C:\Users\pdead\OneDrive\Desktop\project\backend\data\users.db
+2026-03-29 09:40:32,673 - __main__ - INFO - Starting Hybrid Cryptographic Secure Cloud File Storage API
+2026-03-29 09:40:32,679 - werkzeug - WARNING -  * Debugger is active!
+2026-03-29 09:40:32,683 - werkzeug - INFO -  * Debugger PIN: 794-588-990
+2026-03-29 09:41:09,376 - werkzeug - INFO - 127.0.0.1 - - [29/Mar/2026 09:41:09] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-29 09:41:11,436 - werkzeug - INFO - 127.0.0.1 - - [29/Mar/2026 09:41:11] "OPTIONS /api/auth/logout HTTP/1.1" 200 -
+2026-03-29 09:41:11,703 - werkzeug - INFO - 127.0.0.1 - - [29/Mar/2026 09:41:11] "POST /api/auth/logout HTTP/1.1" 200 -
+2026-03-29 09:41:17,467 - werkzeug - INFO - 127.0.0.1 - - [29/Mar/2026 09:41:17] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-03-29 09:41:18,308 - src.auth.auth_db - INFO - User logged in: jithupranith
+2026-03-29 09:41:18,309 - werkzeug - INFO - 127.0.0.1 - - [29/Mar/2026 09:41:18] "POST /api/auth/login HTTP/1.1" 200 -
+2026-03-29 09:41:22,815 - werkzeug - INFO - 127.0.0.1 - - [29/Mar/2026 09:41:22] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-29 09:41:23,133 - src.backend.coordinator - INFO - Auto-selected sensitivity level: low (Blowfish)
+2026-03-29 09:41:23,235 - src.backend.coordinator - INFO - RSA keys initialized
+2026-03-29 09:41:23,235 - src.storage.storage_interface - INFO - Connecting to AWS S3 at s3.amazonaws.com
+2026-03-29 09:41:27,439 - src.storage.storage_interface - WARNING - AWS S3 connection test failed: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: V1P9SBRAFDWFCGGS, host_id: ed/2B61MfMphwjXSIe+GnLWKAWsG3IfKF80G5qns1Rj0F0CUgejRgevM3i4f8RDulm1ZTefd5WYeh6BxtF4tq+Fsv004nqvh
+2026-03-29 09:41:28,210 - src.backend.coordinator - ERROR - Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: J8SY1PEK9ZSPB89E, host_id: SGb54UDJ7Qbqlsw9zjCnHxcwMRFnFY5AOVCbjH/HAxNEXM7yoLJZzN50i6QhrYmxyONYiv0Y6UX0+qI61KUKvnJa9Y4V25Ug
+2026-03-29 09:41:28,211 - __main__ - ERROR - Upload failed: Unexpected error during file upload: Component initialization failed: Failed to initialize AWS S3 storage interface: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: J8SY1PEK9ZSPB89E, host_id: SGb54UDJ7Qbqlsw9zjCnHxcwMRFnFY5AOVCbjH/HAxNEXM7yoLJZzN50i6QhrYmxyONYiv0Y6UX0+qI61KUKvnJa9Y4V25Ug
+2026-03-29 09:41:28,213 - werkzeug - INFO - 127.0.0.1 - - [29/Mar/2026 09:41:28] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2026-03-29 09:41:37,906 - werkzeug - INFO - 127.0.0.1 - - [29/Mar/2026 09:41:37] "OPTIONS /api/upload HTTP/1.1" 200 -
+2026-03-29 09:41:38,230 - src.backend.coordinator - INFO - Auto-selected sensitivity level: medium (ChaCha20)
+2026-03-29 09:41:39,648 - src.backend.coordinator - ERROR - Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: PX51TXRF4833CC2D, host_id: WDKWCS5vryNAVYknKjASqVvpr8eEEgIS0yZLe8NFAuGUdn1HAJLcL9HH9O+S155s2lrnOA/bdRk=
+2026-03-29 09:41:39,649 - __main__ - ERROR - Upload failed: Component operation failed: Unexpected error during AWS S3 upload: Failed to ensure bucket exists: S3 operation failed; code: InvalidAccessKeyId, message: The AWS Access Key Id you provided does not exist in our records., resource: None, request_id: PX51TXRF4833CC2D, host_id: WDKWCS5vryNAVYknKjASqVvpr8eEEgIS0yZLe8NFAuGUdn1HAJLcL9HH9O+S155s2lrnOA/bdRk=
+2026-03-29 09:41:39,650 - werkzeug - INFO - 127.0.0.1 - - [29/Mar/2026 09:41:39] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
